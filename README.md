@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Memoir</h1>
+<h1 align="center">Hi there 👋, I'm Hiver</h1>
 
 <div align="center">
   
@@ -9,11 +9,7 @@
 
 - 🐈 I'm Felix
 - 🌱 I’m currently learning `JavaScript`, `css`, `SQL`.
-- 📫 Discord: `memolr` 
-- 🖼️ Behance: [memoircourte](https://behance.net/memoircourte/)
-
-
-<p align="center"><img align="center" src="/images/cooking.gif"></p>
+- 📫 Discord: `hiver420420420` 
 
 <div align="center">
 </div>
